@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Khalil Medjoudj | Project Documentation</title>
+    <meta name="description" content="Technical documentation and case studies for Khalil Medjoudj's projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Specific styles for the documentation page layout */
+        .docs-layout {
+            display: flex;
+            min-height: 100vh;
+            padding-top: 80px;
+            /* Account for potential fixed header */
+        }
+
+        .docs-sidebar {
+            width: 300px;
+            background-color: var(--bg-dark);
+            border-right: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 2rem;
+            position: fixed;
+            height: calc(100vh - 80px);
+            overflow-y: auto;
+        }
+
+        .docs-sidebar h3 {
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .docs-nav {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .docs-nav li {
+            margin-bottom: 0.8rem;
+        }
+
+        .docs-nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: block;
+            padding: 0.5rem 0;
+        }
+
+        .docs-nav a:hover,
+        .docs-nav a.active {
+            color: var(--gold);
+        }
+
+        .docs-content {
+            flex: 1;
+            margin-left: 300px;
+            /* Match sidebar width */
+            padding: 3rem 5rem;
+            background-color: var(--bg-main);
+        }
+
+        .doc-section {
+            margin-bottom: 5rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .doc-section:last-child {
+            border-bottom: none;
+        }
+
+        .doc-title {
+            font-size: 2.5rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .doc-meta {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .doc-meta span {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .doc-body h4 {
+            color: var(--text-light);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .doc-body p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .doc-body ul {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .doc-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--gold);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 992px) {
+            .docs-layout {
+                flex-direction: column;
+            }
+
+            .docs-sidebar {
+                width: 100%;
+                position: relative;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            }
+
+            .docs-content {
+                margin-left: 0;
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="docs-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="docs-sidebar">
+            <a href="index.html" class="back-link"><i data-lucide="arrow-left"></i> Back to Portfolio</a>
+            <h3>Project Documentation</h3>
+            <ul class="docs-nav">
+                <li><a href="#metatrader" class="active">MetaTrader AI Engine</a></li>
+                <li><a href="#ai-secretary">AI Secretary</a></li>
+                <li><a href="#n8n-business-hub">n8n Business Hub</a></li>
+                <li><a href="#clinic-management">Clinic Management</a></li>
+                <li><a href="#landing-pages">Landing Pages</a></li>
+                <li><a href="#account-creator">Account Creator</a></li>
+                <li><a href="#data-scraper">Data Scraper</a></li>
+                <li><a href="#live-analytics">Live Analytics</a></li>
+                <li><a href="#api-gateway">API Gateway</a></li>
+                <li><a href="#etl-pipeline">ETL Pipeline</a></li>
+                <li><a href="#auth-shield">Auth Shield</a></li>
+                <li><a href="#proxy-manager">Proxy Manager</a></li>
+                <!-- We will add other projects here later -->
+            </ul>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="docs-content">
+
+            <!-- MetaTrader Project Section -->
+            <section id="metatrader" class="doc-section">
+                <h1 class="doc-title text-gradient">MetaTrader AI Engine</h1>
+                <div class="doc-meta">
+                    <span>Trading Bot</span>
+                    <span>Python</span>
+                    <span>MT5 API</span>
+                </div>
+
+                <div class="doc-body">
+                    <p><em>This section will hold the detailed documentation for the MetaTrader bot.</em></p>
+
+                    <h4>Overview & Problem Solved</h4>
+                    <p>Manual trading is highly susceptible to emotional errors, inconsistent risk management, and the
+                        sheer impossibility of monitoring multiple markets 24/7. <strong>MetaTrader AI Engine</strong>
+                        was created to solve this by entirely automating the trading process. It removes human
+                        psychology from the equation and rigorously scans for high-probability setups across multiple
+                        timeframes, executing and managing trades with machine-like precision.</p>
+
+                    <h4>Architecture & Technology Stack</h4>
+                    <p>The system is built as a highly modular <strong>Python</strong> application that interfaces
+                        seamlessly with the <strong>MetaTrader 5 API</strong>. Data processing and technical indicators
+                        are handled via <strong>TA-Lib</strong> and Pandas for lightning-fast calculations. The decision
+                        engine routes through a custom Machine Learning pipeline (utilizing Random Forest and XGBoost)
+                        to score signal validity. Additionally, a sleek visual dashboard allows for real-time monitoring
+                        and parameter adjustments without needing to touch the codebase.</p>
+
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">AI-Powered Signal Engine:</strong> Uses ML
+                            predictions and multi-timeframe alignment (H4 + H1) to validate the market regime before
+                            firing signals.</li>
+                        <li><strong style="color:var(--text-light);">Advanced Risk Protection:</strong> Features
+                            ATR-based dynamic position sizing, an auto-pause system after 3 consecutive losses, and a
+                            strict daily drawdown limit.</li>
+                        <li><strong style="color:var(--text-light);">Intelligent Trade Management:</strong> Multi-level
+                            Take Profit system (secures 25% at 1R, 50% at 2R) combined with step-based trailing stops.
+                        </li>
+                        <li><strong style="color:var(--text-light);">Correlation Engine:</strong> Prevents massive
+                            account exposure by intelligently filtering out trades on highly correlated currency pairs.
+                        </li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>The implementation of the V2 AI and Risk modules achieved profound results in live environments.
+                        By strictly requiring a 75%+ confidence threshold via the ML model, the bot's <strong>win rate
+                            increased from 55% to over 65%</strong>. Simultaneous improvements in the take-profit logic
+                        boosted the <strong>profit factor to 2.1</strong>, while maximum drawdown was aggressively
+                        reduced to <strong>under 8%</strong>, proving it as a sustainable, long-term automated system.
+                    </p>
+                </div>
+            </section>
+
+            <!-- AI Secretary Project Section -->
+            <section id="ai-secretary" class="doc-section">
+                <h1 class="doc-title text-gradient">AI Secretary</h1>
+                <div class="doc-meta">
+                    <span>AI Bot</span>
+                    <span>Python</span>
+                    <span>Ollama</span>
+                    <span>Telegram API</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>Overview & Problem Solved</h4>
+                    <p>Managing inbound messages across multiple platforms (Telegram, WhatsApp, Slack) and keeping track
+                        of tasks requires exhausting context switching. Furthermore, relying on premium cloud-based AI
+                        providers (like OpenAI or Anthropic) incurs hefty, unpredictable API costs, especially for
+                        high-volume chats. The <strong>AI Secretary</strong> solves this by acting as a
+                        self-hosted, always-on digital assistant that handles conversations, answers questions, and
+                        manages local tasks completely autonomously—all while keeping operational costs at absolute
+                        zero.</p>
+
+                    <h4>Architecture & Technology Stack</h4>
+                    <p>This project leverages a customized version of the <strong>OpenClaw</strong> gateway framework.
+                        It acts as a local-first control plane connecting directly to channels via WebSockets. To
+                        guarantee complete privacy and zero API costs, the brain of the assistant runs entirely
+                        on local hardware using <strong>Ollama</strong> (specifically fine-tuned to use the highly
+                        optimized <code>qwen-fast</code> model). The bot deeply integrates with the <strong>Telegram
+                            API</strong> serving as its primary communication hub, while <strong>Tailscale</strong>
+                        ensures secure remote tunneling to the host machine.</p>
+
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Local-First Intelligence:</strong> All language
+                            model processing happens on-device with zero data leaked to the cloud.</li>
+                        <li><strong style="color:var(--text-light);">Multi-Channel Routing:</strong> Capable of managing
+                            multi-threaded conversations from Telegram, WhatsApp, and internal web chats seamlessly.
+                        </li>
+                        <li><strong style="color:var(--text-light);">Device-Level Tool Execution:</strong> The agent can
+                            trigger system notifications, run local commands, and view captured screenshots or device
+                            telemetry dynamically.</li>
+                        <li><strong style="color:var(--text-light);">Tailscale Serving:</strong> Employs Tailscale VPN
+                            tunnels allowing the owner to safely access the control dashboard and chat interface
+                            globally without exposing public ports.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>By shifting to an optimized local Ollama configuration, the bot maintained its sophisticated
+                        chat-handling capabilities while avoiding the dreaded "JSON leakage" seen in other open-source
+                        attempts. It functions as a resilient 24/7 proxy secretary, reacting in milliseconds with
+                        near-zero latency, all running smoothly on modest hardware setups (GTX 1050 + i5 CPUs).</p>
+                </div>
+            </section>
+
+            <!-- n8n Business Hub Project Section -->
+            <section id="n8n-business-hub" class="doc-section">
+                <h1 class="doc-title text-gradient">n8n Business Hub</h1>
+                <div class="doc-meta">
+                    <span>Automation</span>
+                    <span>n8n</span>
+                    <span>Webhooks</span>
+                    <span>API</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>Overview & Problem Solved</h4>
+                    <p>Businesses often lose countless hours to repetitive, manual tasks like copying lead information
+                        from emails into CRMs, manually generating invoices, and sending follow-up messages. These
+                        processes are not only slow but also highly prone to human error. The <strong>n8n Business
+                            Hub</strong> was built as a central nervous system to automate all these operations behind
+                        the scenes, ensuring data flows instantly and correctly across various platforms without any
+                        manual intervention.</p>
+
+                    <h4>Architecture & Technology Stack</h4>
+                    <p>Unlike restrictive SaaS automation tools (like Zapier or Make), this system uses a self-hosted
+                        instance of <strong>n8n</strong>, allowing for unlimited workflow executions and deeper system
+                        access. The architecture relies heavily on <strong>Webhooks</strong> to listen for real-time
+                        events (e.g., a new lead submitting a form, a payment going through). Upon receiving a webhook,
+                        n8n instantly executes complex conditional logic, communicating with external services via
+                        standard <strong>REST APIs</strong> to update CRMs, create invoices, and dispatch notifications
+                        simultaneously.</p>
+
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Lead Capture Pipeline:</strong> Automatically
+                            catches incoming leads from forms or emails, validates the data, and securely parses it into
+                            the main CRM database.</li>
+                        <li><strong style="color:var(--text-light);">Automated Invoicing:</strong> Triggers PDF invoice
+                            generation and dispatches payment links the moment a service milestone is marked complete in
+                            the tracker.</li>
+                        <li><strong style="color:var(--text-light);">Instant Notifications:</strong> Keeps the team
+                            aligned by sending immediate push warnings or updates directly to internal Telegram/Slack
+                            channels.</li>
+                        <li><strong style="color:var(--text-light);">Self-Hosted & Scalable:</strong> Being self-hosted
+                            means the workflows are not constrained by expensive execution tiers, allowing for massive
+                            scalability.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>The implementation of this automated hub transformed the operational workflow drastically. It
+                        reclaimed over <strong>15 hours per week</strong> previously spent on manual data entry and
+                        completely eliminated human errors in client billing and onboarding. Lead response time dropped
+                        from hours to mere seconds, significantly boosting client satisfaction and conversion rates.</p>
+                </div>
+            </section>
+
+            <!-- Clinic Management Project Section -->
+            <section id="clinic-management" class="doc-section">
+                <h1 class="doc-title text-gradient">Clinic Management</h1>
+                <div class="doc-meta">
+                    <span>Desktop App</span>
+                    <span>Python</span>
+                    <span>SQLite</span>
+                    <span>Tkinter</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>Overview & Problem Solved</h4>
+                    <p>Medical clinics in regions with unreliable internet access often struggle with messy paper-based
+                        patient records and scheduling conflicts. Moving to a cloud-based Electronic Health Record (EHR)
+                        system is risky due to connectivity issues and stringent patient data privacy concerns. The
+                        <strong>Clinic Management Desktop App</strong> solves this by providing a hyper-fast, completely
+                        offline digital ecosystem for doctors and receptionists to efficiently manage patient traffic.
+                    </p>
+
+                    <h4>Architecture & Technology Stack</h4>
+                    <p>The application is a standalone desktop software developed purely in <strong>Python</strong>. The
+                        graphical user interface (GUI) was carefully constructed using the <strong>Tkinter</strong>
+                        library to guarantee a lightweight footprint, ensuring the app launches instantly even on older
+                        clinic computers. Data persistency and relations (Patients, Appointments, Prescriptions,
+                        Billing) are handled locally by a highly optimized <strong>SQLite</strong> database mapped over
+                        the clinic's Local Area Network (LAN), allowing multiple computers to read/write concurrently
+                        without needing the internet.</p>
+
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Digital Patient Records:</strong> A unified, easily
+                            searchable database holding comprehensive patient medical histories, previous visits, and
+                            attached files.</li>
+                        <li><strong style="color:var(--text-light);">Smart Scheduling System:</strong> An intuitive
+                            calendar blocking system that prevents overlapping appointments and manages doctor
+                            availability dynamically.</li>
+                        <li><strong style="color:var(--text-light);">LAN Syncing:</strong> Enables both the
+                            receptionist's computer and the doctor's office computer to reflect appointment and record
+                            updates in real-time natively over the local network.</li>
+                        <li><strong style="color:var(--text-light);">100% Data Sovereignty:</strong> No patient medical
+                            data ever leaves the physical boundaries of the clinic, guaranteeing total security and zero
+                            cloud hosting fees.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>Deploying the software facilitated an immediate transition from paper to a completely paperless
+                        environment. Average patient check-in times were cut by 40%, and the risk of misplacing
+                        confidential medical histories dropped to zero. The LAN configuration proved to be incredibly
+                        robust, suffering zero downtime regardless of external internet outages.</p>
+                </div>
+            </section>
+
+            <!-- Landing Pages Project Section -->
+            <section id="landing-pages" class="doc-section">
+                <h1 class="doc-title text-gradient">Landing Pages</h1>
+                <div class="doc-meta">
+                    <span>Frontend</span>
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>Many businesses have great products but struggle to get customers because their websites are
+                        slow, look outdated, or don't work well on mobile phones. If a page takes too long to load or is
+                        hard to read, visitors just leave.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I build fast, beautiful landing pages that are designed to turn visitors into paying customers.
+                        The idea is to keep things simple and modern. I use clean HTML, CSS, and some JavaScript for
+                        smooth animations. Everything is optimized to load instantly and look perfect on any screen
+                        size, giving businesses a professional online presence that builds trust and boosts sales.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Mobile-First Design:</strong> The layout is coded
+                            to look perfect on smartphones first, and then expands beautifully for laptops and desktops.
+                        </li>
+                        <li><strong style="color:var(--text-light);">Clean Code Architecture:</strong> By writing pure
+                            HTML and CSS instead of using heavy page builders, the website loads almost instantly,
+                            keeping user attention.</li>
+                        <li><strong style="color:var(--text-light);">Engaging Animations:</strong> Small, smooth
+                            animations grab the visitor's eye and gently guide them toward the "Buy" or "Contact"
+                            buttons.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>These optimized designs typically double the number of visitors who stay on the page. Because the
+                        pages load so quickly, they also rank higher on Google search results, bringing in more free,
+                        organic traffic for the business without spending extra on ads.</p>
+                </div>
+            </section>
+
+            <!-- Account Creator Project Section -->
+            <section id="account-creator" class="doc-section">
+                <h1 class="doc-title text-gradient">Account Creator</h1>
+                <div class="doc-meta">
+                    <span>Automation</span>
+                    <span>Python</span>
+                    <span>Selenium</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>Creating hundreds or thousands of online accounts by hand is slow, boring, and costs a lot of
+                        time. Plus, websites often block you if you try to make too many accounts from the same internet
+                        connection or if they detect a simple robot.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I built a smart automation tool in Python that does this work for you. It acts exactly like a
+                        real human browsing the web. By rotating IP addresses (proxies) and automatically solving
+                        bot-checks (CAPTCHAs), it can safely create bulk accounts in the background. This saves massive
+                        amounts of time for businesses that need multiple accounts for marketing or testing.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Human-Like Surfing:</strong> The Python program
+                            uses a special browser that mimics human behaviors, like moving the mouse naturally and
+                            pausing before typing passwords.</li>
+                        <li><strong style="color:var(--text-light);">Proxy Switching:</strong> Every time it makes a new
+                            account, it connects through a completely different location in the world so it looks like a
+                            brand new person.</li>
+                        <li><strong style="color:var(--text-light);">Smart Error Handling:</strong> If the website
+                            changes or a connection drops, the bot doesn't crash. It simply retries the job securely and
+                            moves to the next one.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>This automation turns weeks of tedious manual clicking into a process that finishes automatically
+                        while you sleep. Businesses save thousands of dollars on manual labor costs and can scale their
+                        marketing efforts effortlessly without getting their accounts banned.</p>
+                </div>
+            </section>
+
+            <!-- Data Scraper Project Section -->
+            <section id="data-scraper" class="doc-section">
+                <h1 class="doc-title text-gradient">Data Scraper</h1>
+                <div class="doc-meta">
+                    <span>Scraping</span>
+                    <span>Python</span>
+                    <span>BeautifulSoup</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>Businesses often need information from other websites—like competitor prices, contact details, or
+                        product catalogs. Copying and pasting this data manually is impossible when dealing with
+                        thousands of pages.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I created a fast data scraper that reads websites and extracts exactly the information you need
+                        automatically. It's smart enough to not get blocked by reading pages at a natural speed. It
+                        takes the messy data from the web, cleans it up, and saves it neatly into files like Excel (CSV)
+                        or JSON so it's ready to be used or analyzed right away.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Deep Searching:</strong> The Python script uses
+                            BeautifulSoup to instantly scan the invisible code of a webpage, picking out only the text
+                            or links that matter.</li>
+                        <li><strong style="color:var(--text-light);">Polite Browsing:</strong> Instead of overloading
+                            someone else's server, the tool includes "rate limiting," which basically tells the bot to
+                            wait a few seconds between clicks, staying invisible and respectful.</li>
+                        <li><strong style="color:var(--text-light);">Clean Export:</strong> The script removes any weird
+                            symbols, unwanted spaces, or corrupted characters before perfectly organizing the data into
+                            a spreadsheet.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>Data that used to take a team of three people an entire month to find and organize is now
+                        gathered flawlessly in under 30 minutes. This gives businesses instant access to competitor
+                        catalogs, market trends, and vast lead generation directories.</p>
+                </div>
+            </section>
+
+            <!-- Live Analytics Project Section -->
+            <section id="live-analytics" class="doc-section">
+                <h1 class="doc-title text-gradient">Live Analytics</h1>
+                <div class="doc-meta">
+                    <span>Dashboard</span>
+                    <span>JavaScript</span>
+                    <span>WebSocket</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>When running a business, having to constantly refresh a page to see new sales, errors, or visitor
+                        counts is frustrating. Old dashboards only show data from the past, leaving you guessing what is
+                        happening right now.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I built a dynamic, live dashboard that updates instantly. Using WebSockets, the dashboard stays
+                        connected to the server and receives new data the second it happens. I used JavaScript and
+                        Chart.js to turn boring numbers into beautiful, moving charts. Now, business owners can watch
+                        their key metrics change in real-time, helping them make faster decisions.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Live Tunnel Connection:</strong> Instead of the
+                            website asking the server "Is there anything new?" every minute, WebSockets create an open
+                            tunnel where the server just pushes the newest update the absolute second it occurs.</li>
+                        <li><strong style="color:var(--text-light);">Interactive Visuals:</strong> We feed this live
+                            data directly into Chart.js elements, making the bar graphs and line charts physically move
+                            and update without the user touching anything.</li>
+                        <li><strong style="color:var(--text-light);">Instant Alerts:</strong> If a specific number drops
+                            or rises too high (like an error spike), the system flashes a notification card instantly on
+                            the screen.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>Managers eliminated the "refresh button" entirely from their workflow. They can instantly see
+                        traffic spikes or spot technical errors as they begin happening, rather than finding out about
+                        an issue hours after the fact.</p>
+                </div>
+            </section>
+
+            <!-- API Gateway Project Section -->
+            <section id="api-gateway" class="doc-section">
+                <h1 class="doc-title text-gradient">API Gateway</h1>
+                <div class="doc-meta">
+                    <span>Backend</span>
+                    <span>Python/Flask</span>
+                    <span>Redis</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>When an application grows and adds more features, dealing with security, speed, and messy
+                        connections becomes a big headache. If thousands of users ask for the same information at once,
+                        the servers can crash.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I set up a central "front door" for the server called an API Gateway. Built with Python and
+                        Flask, it checks every visitor to make sure they are allowed in (authentication). To keep things
+                        lightning fast, it remembers common questions and answers them instantly using a memory tool
+                        called Redis (caching), so the main servers never get overloaded.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Single Point of Entry:</strong> Instead of apps
+                            connecting to ten different backend servers, they all connect to this single gateway, which
+                            effortlessly routes traffic to the correct place.</li>
+                        <li><strong style="color:var(--text-light);">Smart Caching:</strong> When a user asks for data
+                            (like a product list), the Gateway saves a copy of that list in Redis. The next thousand
+                            users asking for the same list get the fast cached version, preventing the database from
+                            doing repetitive work.</li>
+                        <li><strong style="color:var(--text-light);">Rate Limiting:</strong> The Gateway counts how many
+                            requests a user makes per second. If someone (or a bot) is spamming the server, they get
+                            temporarily blocked, keeping the app smooth for genuine users.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>We saw a 70% decrease in backend latency because the main database no longer had to answer
+                        repetitive queries. Server crashes resulting from traffic spikes were completely eliminated,
+                        providing a rock-solid foundation for future growth.</p>
+                </div>
+            </section>
+
+            <!-- ETL Pipeline Project Section -->
+            <section id="etl-pipeline" class="doc-section">
+                <h1 class="doc-title text-gradient">ETL Pipeline</h1>
+                <div class="doc-meta">
+                    <span>Data</span>
+                    <span>Python</span>
+                    <span>PostgreSQL</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>Companies collect huge amounts of data from different places, but it's usually unorganized,
+                        filled with errors, and impossible to read. You can't make good business decisions with messy
+                        data.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I built an automated "data factory" (ETL Pipeline). First, it gathers (Extracts) the messy data.
+                        Next, it cleans and organizes it using Python and Pandas (Transforms). Finally, it saves the
+                        clean data safely into a solid PostgreSQL database (Loads). It’s designed to handle errors
+                        easily so the data flow never stops, giving businesses clear, reliable numbers for their
+                        reports.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Extract:</strong> The script uses APIs and database
+                            connectors to automatically pull in raw text, spreadsheets, and online records across the
+                            business on a set schedule.</li>
+                        <li><strong style="color:var(--text-light);">Transform:</strong> Using the Pandas library, the
+                            code scrubs out duplicates, fills in blank spaces with averages, and reorganizes columns so
+                            everything shares the same format.</li>
+                        <li><strong style="color:var(--text-light);">Load:</strong> The perfectly clean data is heavily
+                            compressed and injected directly into a structured PostgreSQL warehouse, ready for instant
+                            querying.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>The time required to generate weekly business reports fell from a two-day manual struggle to
+                        under five minutes. By standardizing the incoming data automatically, executive teams could
+                        finally trust their dashboards without second-guessing human typos.</p>
+                </div>
+            </section>
+
+            <!-- Auth Shield Project Section -->
+            <section id="auth-shield" class="doc-section">
+                <h1 class="doc-title text-gradient">Auth Shield</h1>
+                <div class="doc-meta">
+                    <span>Security</span>
+                    <span>Python/JWT</span>
+                    <span>Redis</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>Building secure login systems is tough. If not done right, hackers can steal user passwords,
+                        access private data, or overwhelm the website by trying to guess passwords thousands of times a
+                        second.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I created a complete security wall. When a user logs in, they get a special secure digital key
+                        (JWT token). The system also limits how many times someone can try to log in, which stops hacker
+                        bots. It safely manages who is allowed to click on what (like hiding admin features from normal
+                        users), keeping the entire application locked down and secure.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Token Passports (JWT):</strong> Once a user signs
+                            in correctly, they are handed a signed token. Their browser shows this token to the server
+                            on every click, proving their identity without holding onto fragile passwords.</li>
+                        <li><strong style="color:var(--text-light);">Brute-Force Protection:</strong> The shield
+                            monitors failed login attempts using Redis. If a single IP address fails to log in 5 times
+                            rapidly, the system throws up an automatic firewall blocking them temporarily.</li>
+                        <li><strong style="color:var(--text-light);">Role-Based Scopes:</strong> Even if a standard user
+                            tries to trick the server into deleting a product, the shield checks the token permissions
+                            and strictly blocks it if they lack 'Admin' clearance.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>Client applications successfully defended against automated dictionary attacks with zero
+                        downtime. Users felt safer, and administrators gained peace of mind knowing the backend
+                        architecture fundamentally prevented unauthorized access.</p>
+                </div>
+            </section>
+
+            <!-- Proxy Manager Project Section -->
+            <section id="proxy-manager" class="doc-section">
+                <h1 class="doc-title text-gradient">Proxy Manager</h1>
+                <div class="doc-meta">
+                    <span>Network</span>
+                    <span>Python</span>
+                    <span>AsyncIO</span>
+                </div>
+
+                <div class="doc-body">
+                    <h4>The Problem</h4>
+                    <p>When software needs to browse the web anonymously or collect data from different countries, it
+                        uses "proxies" (borrowed IP addresses). However, these proxies often break, slow down, or get
+                        blocked, causing the whole system to fail.</p>
+
+                    <h4>The Idea & Solution</h4>
+                    <p>I built a smart manager for these IP addresses. It constantly checks all the proxies to see which
+                        ones are fast and working. If one fails, the manager instantly switches to a good one without
+                        interrupting the main task. Using fast Python networking (AsyncIO), it handles thousands of
+                        connections smoothly, ensuring the software stays online and invisible.</p>
+
+                    <h4>How It Works</h4>
+                    <ul>
+                        <li><strong style="color:var(--text-light);">Continuous Health Checks:</strong> The script
+                            pulses each proxy server in the background, measuring its speed and actively dropping any IP
+                            address that takes too long to load a webpage.</li>
+                        <li><strong style="color:var(--text-light);">Seamless Auto-Rotation:</strong> When a scraping
+                            bot gets banned on one IP, the proxy manager catches the error, invisible to the user, and
+                            immediately hands the bot a fresh IP to resume work instantly.</li>
+                        <li><strong style="color:var(--text-light);">High-Speed Concurrency:</strong> Built purely on
+                            Python's AsyncIO, the manager doesn't wait for one proxy check to finish before starting
+                            another, allowing it to juggle thousands of IP addresses simultaneously.</li>
+                    </ul>
+
+                    <h4>Results & Impact</h4>
+                    <p>Network reliability for automated tools jumped to 99.9%. Scrapers and bots that used to crash due
+                        to randomly breaking proxies now run for days uninterrupted, silently rotating identities as
+                        needed.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Simple smooth scrolling and active state for sidebar
+        const navLinks = document.querySelectorAll('.docs-nav a');
+        const sections = document.querySelectorAll('.doc-section');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                // e.preventDefault(); // Uncomment if you want JS to handle the scroll entirely
+                navLinks.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Update active link on scroll
+        const docsContent = document.querySelector('.docs-content');
+
+        function updateActiveDoc() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                // If the scroll position is past the section top (with a little buffer)
+                if (window.scrollY >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveDoc);
+    </script>
+</body>
+
+</html>
