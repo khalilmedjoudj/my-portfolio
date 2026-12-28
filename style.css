@@ -123,3 +123,14 @@ html:has(dialog[open]){overflow:hidden}
 .tech dt{color:var(--sub);font-size:clamp(16px,1.5vw,22px)}
 .tech dd{margin:0;font-size:clamp(22px,2.45vw,38px);line-height:1.25;letter-spacing:-.035em}
 @media(max-width:760px){.tech dl div{display:block;padding:18px 0}.tech dt{margin-bottom:8px}}
+.list a[data-id="hermes"] img, aside img[src$="hermes-icon.png"]{background:#101928;object-fit:contain;object-position:center;padding:6px}
+.gallery figure:has(img[src$="hermes-icon.png"]){display:flex;align-items:center;gap:22px}
+.gallery a:has(img[src$="hermes-icon.png"]){width:min(32%,152px);flex:none}
+.gallery img[src$="hermes-icon.png"],dialog img[src$="hermes-icon.png"]{background:#101928;padding:12px}
+.gallery figure:has(img[src$="hermes-icon.png"]) figcaption{margin:0}
+.list a[data-id="forex"] img{object-position:center}
+.list a[data-id="forex"] img,aside img[src$="exness.ico"]{object-fit:contain;background:#ffde02}
+.gallery img[src$="exness.ico"],dialog img[src$="exness.ico"]{width:96px;height:96px;border:0}
+.gallery figure:has(img[src$="exness.ico"]){align-self:center}
+.gallery a:has(img[src$="exness.ico"]){width:fit-content}
+aside:has(img[src$="exness.ico"]){width:128px}
